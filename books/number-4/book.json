@@ -22,7 +22,7 @@
   ],
   "pages": [
     {
-      "image": "1.webp",
+      "image": "1.webp?v=3",
       "clips": [
         {
           "speaker": "narrator",
@@ -34,8 +34,8 @@
           "text": "둘씩 둘씩 손잡고 건너자! 짝꿍이랑 건너면 덜 흔들려!",
           "audio": "voice/p1-1.mp3?v=6",
           "bubble": {
-            "x": 51,
-            "y": 26,
+            "x": 57,
+            "y": 38,
             "tail": "left"
           }
         },
@@ -47,7 +47,7 @@
       ]
     },
     {
-      "image": "2.webp",
+      "image": "2.webp?v=3",
       "big": "2",
       "clips": [
         {
@@ -60,8 +60,8 @@
           "text": "하나, 둘! 우리 둘이 함께 건넜다!",
           "audio": "voice/p2-1.mp3",
           "bubble": {
-            "x": 39,
-            "y": 26,
+            "x": 66,
+            "y": 30,
             "tail": "down"
           }
         },
@@ -73,7 +73,7 @@
       ]
     },
     {
-      "image": "3.webp?v=2",
+      "image": "3.webp?v=3",
       "big": "4",
       "clips": [
         {
@@ -86,8 +86,8 @@
           "text": "날개 꼭 잡아! 하나, 둘, 하나, 둘!",
           "audio": "voice/p3-1.mp3",
           "bubble": {
-            "x": 36,
-            "y": 24,
+            "x": 66,
+            "y": 29,
             "tail": "down"
           }
         },
@@ -99,7 +99,7 @@
       ]
     },
     {
-      "image": "4.webp",
+      "image": "4.webp?v=3",
       "big": "6",
       "clips": [
         {
@@ -112,8 +112,8 @@
           "text": "우리도 짝꿍이랑 함께야! 꼬리 꼭!",
           "audio": "voice/p4-1.mp3",
           "bubble": {
-            "x": 38,
-            "y": 23,
+            "x": 47,
+            "y": 34,
             "tail": "down"
           }
         },
@@ -125,7 +125,7 @@
       ]
     },
     {
-      "image": "5.webp?v=2",
+      "image": "5.webp?v=3",
       "big": "7",
       "clips": [
         {
@@ -138,9 +138,9 @@
           "text": "괜찮아, 나 혼자서도 건널 수 있어!",
           "audio": "voice/p5-1.mp3",
           "bubble": {
-            "x": 16,
+            "x": 17,
             "y": 20,
-            "tail": "down"
+            "tail": "left"
           }
         },
         {
@@ -151,7 +151,7 @@
       ]
     },
     {
-      "image": "6.webp?v=2",
+      "image": "6.webp?v=3",
       "big": "7",
       "clips": [
         {
@@ -164,8 +164,8 @@
           "text": "으아앙, 다리가 너무 흔들려!",
           "audio": "voice/p6-1.mp3",
           "bubble": {
-            "x": 32,
-            "y": 24,
+            "x": 47,
+            "y": 23,
             "tail": "down"
           }
         },
@@ -174,8 +174,8 @@
           "text": "움직이지 마! 내가 도와줄게!",
           "audio": "voice/p6-2.mp3?v=6",
           "bubble": {
-            "x": 72,
-            "y": 22,
+            "x": 90,
+            "y": 17,
             "tail": "down"
           }
         },
@@ -187,7 +187,7 @@
       ]
     },
     {
-      "image": "7.webp?v=2",
+      "image": "7.webp?v=3",
       "big": "8",
       "clips": [
         {
@@ -200,8 +200,8 @@
           "text": "나랑 짝꿍 할래?",
           "audio": "voice/p7-1.mp3",
           "bubble": {
-            "x": 24,
-            "y": 35,
+            "x": 40,
+            "y": 32,
             "tail": "right"
           }
         },
@@ -210,8 +210,8 @@
           "text": "좋아! 같이 가자!",
           "audio": "voice/p7-2.mp3",
           "bubble": {
-            "x": 44,
-            "y": 24,
+            "x": 55,
+            "y": 22,
             "tail": "down"
           }
         },
@@ -223,7 +223,7 @@
       ]
     },
     {
-      "image": "8.webp?v=2",
+      "image": "8.webp?v=3",
       "big": "2 4 6 8",
       "clips": [
         {
@@ -236,9 +236,9 @@
           "text": "둘씩 둘씩 손잡으니 하나도 안 무섭다! 자, 소풍 출발!",
           "audio": "voice/p8-1.mp3?v=6",
           "bubble": {
-            "x": 80,
-            "y": 28,
-            "tail": "down"
+            "x": 81,
+            "y": 22,
+            "tail": "right"
           }
         },
         {
