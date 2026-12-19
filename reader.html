@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>코끼리의 동화</title>
+  <meta name="theme-color" content="#a78bfa">
+  <link rel="icon" type="image/png" href="../icons/app-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="reader.css?v=20">
+</head>
+<body>
+  <!-- 1. 시작 화면: 그림이 꽉 차고, 위에 제목과 읽기 버튼 (소리를 켜려면 누르는 동작이 한 번 필요해요) -->
+  <section id="start" class="start" hidden>
+    <img id="cover" class="start__cover" alt="" width="960" height="540">
+    <div class="start__panel">
+      <h1 id="title" class="start__title"></h1>
+      <p id="meta" class="start__meta"></p>
+      <div class="start__buttons">
+        <button id="start-btn" type="button" class="btn btn--big btn--play" aria-label="읽기">
+          <img src="images/ui/play.webp" alt="" class="ico ico--big">읽기
+        </button>
+        <a class="btn btn--big btn--light" href="index.html"><img src="images/ui/home.webp" alt="" class="ico ico--big">처음으로</a>
+      </div>
+    </div>
+    <p id="copyright" class="start__copy"></p>
+  </section>
+
+  <!-- 2. 읽는 화면: 말하는 캐릭터 근처에 말풍선, 해설은 아래 글 -->
+  <main id="book" class="book" hidden>
+    <div class="stage">
+      <img id="page-img" class="stage__img" alt="">
+      <div id="bubbles" class="bubbles"></div>
+      <div id="big" class="stage__big" hidden></div>
+    </div>
+    <div id="lines" class="lines" aria-live="polite"></div>
+    <nav class="bar" aria-label="쪽 넘기기">
+      <a class="btn btn--icon" href="index.html" aria-label="처음으로 나가기"><img src="images/ui/home.webp" alt="" class="ico"></a>
+      <button id="prev" type="button" class="btn btn--icon" aria-label="앞 쪽"><img src="images/ui/skip.webp" alt="" class="ico ico--flip"></button>
+      <button id="pause" type="button" class="btn btn--icon" aria-label="일시정지"><img id="pause-icon" src="images/ui/pause.webp" alt="" class="ico"></button>
+      <button id="replay" type="button" class="btn btn--icon" aria-label="다시 듣기"><img src="images/ui/speaker.webp" alt="" class="ico"></button>
+      <span id="count" class="bar__count"></span>
+      <button id="next" type="button" class="btn btn--icon" aria-label="다음 쪽"><img src="images/ui/skip.webp" alt="" class="ico"></button>
+    </nav>
+  </main>
+
+  <!-- 2-2. 엄마와 이야기해요: book.json에 talk가 있는 책만. 질문이 한 화면에 하나씩 -->
+  <section id="talk" class="talk" hidden>
+    <img id="talk-img" class="talk__img" alt="">
+    <div class="talk__panel">
+      <p class="talk__label">엄마와 이야기해요</p>
+      <p id="talk-q" class="talk__q" aria-live="polite"></p>
+      <p class="talk__hint">엄마, 아이가 대답하면 칭찬해 주세요.</p>
+    </div>
+    <button id="talk-next" type="button" class="btn btn--icon talk__next" aria-label="다음 질문"><img src="images/ui/skip.webp" alt="" class="ico ico--big"></button>
+  </section>
+
+  <!-- 3. 끝 화면 -->
+  <section id="end" class="end end--finish" hidden>
+    <img id="end-img" class="end__bg" alt="">
+    <h2 class="end__title">끝!</h2>
+    <p class="end__sub">끝까지 읽었어요.<br>참 잘했어요!</p>
+    <div class="end__buttons">
+      <a class="end__home" href="index.html" aria-label="처음으로"><img src="images/ui/home-btn.webp" alt="처음으로" draggable="false"></a>
+    </div>
+  </section>
+
+  <!-- 불러오지 못했을 때 -->
+  <section id="error" class="end" hidden>
+    <h2 class="end__title">앗!</h2>
+    <p id="error-text" class="end__sub"></p>
+    <a class="btn btn--big btn--light" href="index.html"><img src="images/ui/home.webp" alt="" class="ico ico--big">처음으로</a>
+  </section>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="js/landscape.js"></script>
+  <script type="module" src="reader.js?v=21"></script>
+</body>
+</html>

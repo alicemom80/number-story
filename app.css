@@ -1,0 +1,53 @@
+/* 숫자 동화: 시작 화면(index.html)과 카드놀이 화면(cards.html)이 함께 쓰는 모양 */
+:root {
+  --bg: #fff3d6; --card: #fffdf7; --line: #f0d9a8; --ink: #3a2f1e; --sub: #8a7a5c; --accent: #a78bfa; --accent-ink: #fff;
+  --btn-min: 56px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font-family: "Jua", "Gowun Dodum", system-ui, "Malgun Gothic", sans-serif; }
+body { display: flex; flex-direction: column; min-height: 100dvh; }
+button, a { font-family: inherit; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: var(--btn-min); padding: 0 22px;
+  font-size: 22px; color: var(--ink); text-decoration: none; background: var(--card); border: 3px solid var(--line); border-radius: 22px; cursor: pointer;
+}
+.btn--primary { color: var(--accent-ink); background: var(--accent); border-color: var(--accent); }
+.btn img { width: 32px; height: 32px; }
+
+/* 시작 화면 */
+.home { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 10px 14px 6px; min-height: 0; }
+.home__head { display: flex; align-items: center; gap: 12px; }
+.home__elephant { height: clamp(52px, 16vh, 96px); width: auto; }
+.home__title { margin: 0; font-size: clamp(24px, 6vh, 40px); line-height: 1.15; text-align: left; }
+.home__title small { display: block; font-size: .5em; color: var(--sub); }
+.books { display: grid; grid-template-columns: repeat(var(--cols, 3), 1fr); gap: 12px; width: min(100%, 900px); }
+.book {
+  display: flex; flex-direction: column; min-height: 48px; padding: 6px; color: var(--ink); text-decoration: none; background: var(--card);
+  border: 3px solid var(--line); border-radius: 20px; cursor: pointer; overflow: hidden;
+}
+.book img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; background: var(--line); }
+.book span { padding: 6px 4px 2px; font-size: clamp(15px, 3.2vh, 21px); text-align: center; line-height: 1.2; }
+.book b { display: block; color: var(--accent); font-weight: normal; font-size: .8em; }
+.copyright { flex: none; margin: 0; padding: 6px 8px 10px; text-align: center; font-size: 13px; color: var(--sub); }
+
+/* 카드놀이 화면 */
+.cards { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+.cards__start { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 14px; text-align: center; }
+.cards__start h1 { margin: 0; font-size: clamp(26px, 6vh, 40px); }
+.cards__start p { margin: 0; color: var(--sub); font-size: clamp(16px, 3vh, 20px); }
+.cards__row { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+.cards__bar { display: flex; align-items: center; flex: none; padding: 6px 8px 0; }
+.cards__bar .btn { min-width: 56px; padding: 0 10px; }
+#cardplay { flex: 1; min-height: 0; }
+[hidden] { display: none !important; }
+
+@media (max-height: 420px) {
+  :root { --btn-min: 48px; }
+  .btn { font-size: 19px; padding: 0 16px; }
+  .home { gap: 6px; padding-top: 6px; }
+  .books { gap: 8px; }
+  .book { padding: 4px; border-width: 2px; border-radius: 14px; }
+  .book img { border-radius: 10px; }
+  .copyright { padding: 2px 6px 6px; }
+}

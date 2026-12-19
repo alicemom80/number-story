@@ -1,0 +1,252 @@
+{
+  "id": "number-4",
+  "title": "흔들흔들 다리",
+  "series": "숫자편",
+  "level": 4,
+  "ages": "2~5세",
+  "cover": "n4.webp",
+  "captions": "one",
+  "talk": [
+    {
+      "text": "다리를 건넌 공룡은 모두 몇 마리였지?",
+      "page": 8
+    },
+    {
+      "text": "무서워하는 브라키오를 누가 도와줬어?",
+      "page": 7
+    },
+    {
+      "text": "나는 어떤 친구랑 짝꿍 하고 싶어?",
+      "page": 8
+    }
+  ],
+  "pages": [
+    {
+      "image": "1.webp",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "오늘은 공룡 나라 소풍 날! 계곡 위에 흔들흔들 출렁다리가 있어요.",
+          "audio": "voice/p1-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "둘씩 둘씩 손잡고 건너자! 짝꿍이랑 건너면 덜 흔들려!",
+          "audio": "voice/p1-1.mp3?v=6",
+          "bubble": {
+            "x": 51,
+            "y": 26,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "친구들은 두근두근, 줄을 섰어요.",
+          "audio": "voice/p1-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "2.webp",
+      "big": "2",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "먼저 아기 티라노와 친구가 손을 꼭 잡고 건너요.",
+          "audio": "voice/p2-0.mp3"
+        },
+        {
+          "speaker": "trex",
+          "text": "하나, 둘! 우리 둘이 함께 건넜다!",
+          "audio": "voice/p2-1.mp3",
+          "bubble": {
+            "x": 39,
+            "y": 26,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "둘! 무사히 건넜어요.",
+          "audio": "voice/p2-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "3.webp?v=2",
+      "big": "4",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "이번에는 아기 프테라 두 마리예요. 날개를 꼭 잡고 건너요.",
+          "audio": "voice/p3-0.mp3"
+        },
+        {
+          "speaker": "ptera",
+          "text": "날개 꼭 잡아! 하나, 둘, 하나, 둘!",
+          "audio": "voice/p3-1.mp3",
+          "bubble": {
+            "x": 36,
+            "y": 24,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "둘, 넷! 모두 넷이 건넜어요.",
+          "audio": "voice/p3-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "4.webp",
+      "big": "6",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "그다음엔 아기 스테고 두 마리가 꼬리를 살짝 맞잡고 건너요.",
+          "audio": "voice/p4-0.mp3"
+        },
+        {
+          "speaker": "stego",
+          "text": "우리도 짝꿍이랑 함께야! 꼬리 꼭!",
+          "audio": "voice/p4-1.mp3",
+          "bubble": {
+            "x": 38,
+            "y": 23,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "둘, 넷, 여섯! 여섯이 건넜어요.",
+          "audio": "voice/p4-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "5.webp?v=2",
+      "big": "7",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "이제 아기 브라키오 한 마리만 남았어요. 짝꿍이 없어 혼자예요.",
+          "audio": "voice/p5-0.mp3"
+        },
+        {
+          "speaker": "brachio",
+          "text": "괜찮아, 나 혼자서도 건널 수 있어!",
+          "audio": "voice/p5-1.mp3",
+          "bubble": {
+            "x": 16,
+            "y": 20,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "하나가 남았어요. 이런 숫자는 홀수예요.",
+          "audio": "voice/p5-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "6.webp?v=2",
+      "big": "7",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "그때, 브라키오가 한 발을 내딛자 다리가 흔들흔들, 출렁출렁!",
+          "audio": "voice/p6-0.mp3"
+        },
+        {
+          "speaker": "brachio",
+          "text": "으아앙, 다리가 너무 흔들려!",
+          "audio": "voice/p6-1.mp3",
+          "bubble": {
+            "x": 32,
+            "y": 24,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "elephant",
+          "text": "움직이지 마! 내가 도와줄게!",
+          "audio": "voice/p6-2.mp3?v=6",
+          "bubble": {
+            "x": 72,
+            "y": 22,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "브라키오는 다리 한가운데에서 오들오들 떨었어요.",
+          "audio": "voice/p6-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "7.webp?v=2",
+      "big": "8",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "바로 그때, 풀숲에서 알이 톡! 아기 브라키오가 한 마리 더 나왔어요.",
+          "audio": "voice/p7-0.mp3"
+        },
+        {
+          "speaker": "brachio",
+          "text": "나랑 짝꿍 할래?",
+          "audio": "voice/p7-1.mp3",
+          "bubble": {
+            "x": 24,
+            "y": 35,
+            "tail": "right"
+          }
+        },
+        {
+          "speaker": "brachio",
+          "text": "좋아! 같이 가자!",
+          "audio": "voice/p7-2.mp3",
+          "bubble": {
+            "x": 44,
+            "y": 24,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "둘이 손을 꼭 잡자 다리가 흔들리지 않아요. 이제 모두 여덟이에요!",
+          "audio": "voice/p7-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "8.webp?v=2",
+      "big": "2 4 6 8",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "둘씩 짝을 지어 세어 봐요. 둘, 넷, 여섯, 여덟!",
+          "audio": "voice/p8-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "둘씩 둘씩 손잡으니 하나도 안 무섭다! 자, 소풍 출발!",
+          "audio": "voice/p8-1.mp3?v=6",
+          "bubble": {
+            "x": 80,
+            "y": 28,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "혼자 남는 친구가 없어요. 짝수예요! 모두 웃으며 소풍을 떠났어요.",
+          "audio": "voice/p8-2.mp3"
+        }
+      ]
+    }
+  ]
+}

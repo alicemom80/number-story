@@ -1,0 +1,243 @@
+{
+  "id": "number-1",
+  "title": "쉿, 숨어 있어!",
+  "series": "숫자편",
+  "level": 1,
+  "ages": "2~5세",
+  "cover": "n1.webp",
+  "captions": "one",
+  "talk": [
+    {
+      "text": "숨어 있던 친구는 모두 몇 마리였지? 누구누구였을까?",
+      "page": 5
+    },
+    {
+      "text": "친구들은 왜 코끼리한테 비밀로 했을까?",
+      "page": 7
+    },
+    {
+      "text": "내 생일에는 누가 와서 축하해 줬으면 좋겠어?",
+      "page": 8
+    }
+  ],
+  "pages": [
+    {
+      "image": "1.webp",
+      "big": "0",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "오늘은 코끼리의 생일이에요! 그런데 이상해요. 아무도 안 보여요.",
+          "audio": "voice/p1-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "내 생일인데… 다들 어디 갔지? 잊어버렸나?",
+          "audio": "voice/p1-1.mp3?v=6",
+          "bubble": {
+            "x": 48,
+            "y": 34,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "코끼리는 시무룩, 고개를 푹 숙였어요.",
+          "audio": "voice/p1-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "2.webp",
+      "big": "1",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "그때, 나무 뒤에서 토끼 귀가 쫑긋! 숨은 친구가 한 마리 있어요.",
+          "audio": "voice/p2-0.mp3?v=7"
+        },
+        {
+          "speaker": "rabbit",
+          "text": "쉿! 깜짝 파티는 비밀이야!",
+          "audio": "voice/p2-1.mp3?v=3",
+          "bubble": {
+            "x": 96,
+            "y": 28,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "토끼는 두근두근, 숨을 꾹 참았어요.",
+          "audio": "voice/p2-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "3.webp",
+      "big": "1+2=3",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "이번에는 덤불 아래로 꼬리가 살랑살랑, 두 개!",
+          "audio": "voice/p3-0.mp3"
+        },
+        {
+          "speaker": "squirrel",
+          "text": "쉿쉿! 꼬리가 자꾸 삐져나와… 살금살금!",
+          "audio": "voice/p3-1.mp3?v=3",
+          "bubble": {
+            "x": 77,
+            "y": 26,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "토끼 한 마리에 다람쥐 두 마리, 모두 세 마리예요.",
+          "audio": "voice/p3-2.mp3?v=7"
+        }
+      ]
+    },
+    {
+      "image": "4.webp",
+      "big": "3+3=6",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "그다음엔 바위 뒤에서 펭귄 부리가 삐죽삐죽, 세 개!",
+          "audio": "voice/p4-0.mp3"
+        },
+        {
+          "speaker": "penguin",
+          "text": "뒤뚱뒤뚱 걸으면 들켜! 쉿, 가만히!",
+          "audio": "voice/p4-1.mp3",
+          "bubble": {
+            "x": 71,
+            "y": 20,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "세 마리에 세 마리 더, 모두 여섯 마리예요!",
+          "audio": "voice/p4-2.mp3?v=7"
+        }
+      ]
+    },
+    {
+      "image": "5.webp",
+      "big": "6+4=10",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "이번에는 풀숲에서 삐약삐약! 병아리 네 마리예요.",
+          "audio": "voice/p5-0.mp3"
+        },
+        {
+          "speaker": "chick",
+          "text": "삐약삐약! 쉿… 삐약!",
+          "audio": "voice/p5-1.mp3?v=3",
+          "bubble": {
+            "x": 72,
+            "y": 28,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "코끼리는 못 들었어요. 이제 모두 열 마리예요!",
+          "audio": "voice/p5-2.mp3?v=7"
+        }
+      ]
+    },
+    {
+      "image": "6.webp",
+      "big": "10",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "코끼리가 집으로 돌아와 문을 열어요. 끼이익…",
+          "audio": "voice/p6-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "휴… 올해는 혼자 생일인가 봐.",
+          "audio": "voice/p6-1.mp3?v=6",
+          "bubble": {
+            "x": 40,
+            "y": 35,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "집 안이 쥐 죽은 듯 조용해요. 그런데 왠지 수상해요!",
+          "audio": "voice/p6-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "7.webp",
+      "big": "10",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "그 순간, 반짝! 불이 켜졌어요.",
+          "audio": "voice/p7-0.mp3"
+        },
+        {
+          "speaker": "rabbit",
+          "text": "짜잔! 생일 축하해, 코끼리야!",
+          "audio": "voice/p7-1.mp3?v=3",
+          "bubble": {
+            "x": 60,
+            "y": 24,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "elephant",
+          "text": "우와! 다들 여기 숨어 있었구나!",
+          "audio": "voice/p7-2.mp3?v=6",
+          "bubble": {
+            "x": 16,
+            "y": 22,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "친구 열 마리가 튀어나와 코끼리는 엉덩방아를 쿵!",
+          "audio": "voice/p7-3.mp3?v=7"
+        }
+      ]
+    },
+    {
+      "image": "8.webp",
+      "big": "10",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "케이크 위에는 초가 일곱 개예요. 코끼리가 오늘 일곱 살이 되었거든요!",
+          "audio": "voice/p8-0.mp3"
+        },
+        {
+          "speaker": "elephant",
+          "text": "후우~! 모두 고마워. 최고의 생일이야!",
+          "audio": "voice/p8-1.mp3?v=6",
+          "bubble": {
+            "x": 19,
+            "y": 28,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "훨훨, 친구들 모자가 날아가요. 모두의 마음도 둥실 떠올랐어요.",
+          "audio": "voice/p8-2.mp3"
+        }
+      ]
+    }
+  ]
+}

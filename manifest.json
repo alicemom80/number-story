@@ -1,0 +1,10 @@
+{
+  "name": "코끼리의 숫자 동화",
+  "short_name": "코끼리의 숫자 동화",
+  "start_url": "index.html",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#bfe3f5",
+  "theme_color": "#bfe3f5",
+  "icons": [{ "src": "images/icon.png", "sizes": "any", "type": "image/png" }]
+}

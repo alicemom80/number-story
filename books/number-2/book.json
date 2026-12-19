@@ -1,0 +1,253 @@
+{
+  "id": "number-2",
+  "title": "쉿! 티라노가 자요",
+  "series": "숫자편",
+  "level": 2,
+  "ages": "2~5세",
+  "cover": "n2.webp",
+  "captions": "one",
+  "talk": [
+    {
+      "text": "발자국을 세면서 걸었지? 엄마를 만난 건 몇 번째 발자국이었어?",
+      "page": 8
+    },
+    {
+      "text": "티라노는 브라키오를 어떻게 도와줬어?",
+      "page": 7
+    },
+    {
+      "text": "길을 잃으면 어떻게 하면 좋을까?",
+      "page": 1
+    }
+  ],
+  "pages": [
+    {
+      "image": "1.webp",
+      "big": "1",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "아기 브라키오가 나비를 쫓다가 길을 잃었어요.",
+          "audio": "voice/p1-0.mp3"
+        },
+        {
+          "speaker": "brachio",
+          "text": "엄마~ 어디 있어요?",
+          "audio": "voice/p1-1.mp3",
+          "bubble": {
+            "x": 36,
+            "y": 24,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "눈물이 글썽글썽! 그런데 땅에 커다란 발자국이 있어요.",
+          "audio": "voice/p1-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "2.webp",
+      "big": "2 3",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "브라키오는 발자국을 따라 콩콩콩 걸어가요.",
+          "audio": "voice/p2-0.mp3"
+        },
+        {
+          "speaker": "brachio",
+          "text": "하나 다음은 둘! 그다음은 셋!",
+          "audio": "voice/p2-1.mp3",
+          "bubble": {
+            "x": 41,
+            "y": 34,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "발자국은 길게길게 이어져요.",
+          "audio": "voice/p2-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "3.webp",
+      "big": "4",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "넷! 그런데 저 앞에서 드르렁 쿨쿨! 커다란 티라노가 자고 있어요.",
+          "audio": "voice/p3-0.mp3"
+        },
+        {
+          "speaker": "brachio",
+          "text": "어… 어떡하지?",
+          "audio": "voice/p3-1.mp3",
+          "bubble": {
+            "x": 20,
+            "y": 34,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "발자국은 티라노 코앞까지 이어져요. 가슴이 콩닥콩닥!",
+          "audio": "voice/p3-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "4.webp",
+      "big": "5 6",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "브라키오는 살금살금, 발끝으로 사뿐사뿐 걸어가요.",
+          "audio": "voice/p4-0.mp3"
+        },
+        {
+          "speaker": "brachio",
+          "text": "쉿! 소곤소곤 세어 보자. 다섯, 여섯…",
+          "audio": "voice/p4-1.mp3",
+          "bubble": {
+            "x": 18,
+            "y": 32,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "티라노는 아직 쿨쿨 자고 있어요.",
+          "audio": "voice/p4-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "5.webp",
+      "big": "7 8",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "이번에는 티라노의 콧바람이 훅! 브라키오의 코가 간질간질해요.",
+          "audio": "voice/p5-0.mp3"
+        },
+        {
+          "speaker": "brachio",
+          "text": "일곱, 여덟… 에… 에…",
+          "audio": "voice/p5-1.mp3",
+          "bubble": {
+            "x": 12,
+            "y": 28,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "trex",
+          "text": "에에에취!",
+          "audio": "voice/p5-2.mp3",
+          "bubble": {
+            "x": 52,
+            "y": 14,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "깜짝 놀란 브라키오는 얼음처럼 굳었어요.",
+          "audio": "voice/p5-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "6.webp",
+      "big": "9",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "그때, 티라노가 눈을 번쩍 떴어요! 쿵, 쿵, 쿵…",
+          "audio": "voice/p6-0.mp3"
+        },
+        {
+          "speaker": "trex",
+          "text": "어? 거기 누구냐?",
+          "audio": "voice/p6-1.mp3",
+          "bubble": {
+            "x": 50,
+            "y": 14,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "brachio",
+          "text": "아홉… 구… 구…",
+          "audio": "voice/p6-2.mp3",
+          "bubble": {
+            "x": 20,
+            "y": 32,
+            "tail": "down"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "브라키오는 눈을 꼭 감았어요. 어떻게 될까요?",
+          "audio": "voice/p6-3.mp3"
+        }
+      ]
+    },
+    {
+      "image": "7.webp",
+      "big": "10",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "그런데 티라노가 씩 웃었어요.",
+          "audio": "voice/p7-0.mp3"
+        },
+        {
+          "speaker": "trex",
+          "text": "길을 잃었구나? 무서워 마. 내가 엄마한테 데려다줄게!",
+          "audio": "voice/p7-1.mp3",
+          "bubble": {
+            "x": 62,
+            "y": 35,
+            "tail": "left"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "브라키오는 티라노 등에 올라타 마음이 든든했어요.",
+          "audio": "voice/p7-2.mp3"
+        }
+      ]
+    },
+    {
+      "image": "8.webp?v=2",
+      "big": "10",
+      "clips": [
+        {
+          "speaker": "narrator",
+          "text": "쿵! 쿵! 열 번째 발자국 옆에 엄마가 기다리고 있어요.",
+          "audio": "voice/p8-0.mp3"
+        },
+        {
+          "speaker": "brachio",
+          "text": "엄마아~!",
+          "audio": "voice/p8-1.mp3",
+          "bubble": {
+            "x": 42,
+            "y": 44,
+            "tail": "right"
+          }
+        },
+        {
+          "speaker": "narrator",
+          "text": "엄마 품에 쏙 안긴 브라키오는 마음이 포근했어요.",
+          "audio": "voice/p8-2.mp3"
+        }
+      ]
+    }
+  ]
+}

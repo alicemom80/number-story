@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>카드놀이 · 숫자 동화</title>
+  <meta name="theme-color" content="#a78bfa">
+  <link rel="icon" type="image/png" href="images/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="app.css?v=1">
+  <link rel="stylesheet" href="cardplay.css?v=2">
+</head>
+<body>
+  <main class="cards">
+    <!-- 바로 시작해요. 카카오톡 같은 앱 안 브라우저일 때만 이 시작 화면을 보여 줘요(기본 브라우저로 열려고) -->
+    <section id="cards-start" class="cards__start" hidden>
+      <h1>🃏 카드놀이</h1>
+      <p>숫자와 기호를 보고 들어요.<br>손으로 밀어서 넘겨요.</p>
+      <div class="cards__row">
+        <button id="cards-go" type="button" class="btn btn--primary">▶ 시작</button>
+        <a class="btn" href="index.html">🏠 처음으로</a>
+      </div>
+    </section>
+    <div id="cardplay" hidden></div>
+  </main>
+  <p id="copyright" class="copyright"></p>
+
+  <script src="config.js"></script>
+  <script src="js/landscape.js"></script>
+  <script src="cardplay.js?v=2"></script>
+  <script type="module" src="cards.js?v=2"></script>
+</body>
+</html>
