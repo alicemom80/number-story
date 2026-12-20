@@ -77,7 +77,21 @@
   <div id="toast" class="toast" role="status" hidden></div>
 
   <script src="config.js"></script>
-  <script src="js/landscape.js"></script>
+  <script>
+(() => {
+  const isPhone = matchMedia("(pointer: coarse)").matches;
+  const installed = matchMedia("(display-mode: fullscreen), (display-mode: standalone)").matches;
+  const root = document.documentElement;
+  if (!isPhone) return;
+  const style = document.createElement("style");
+  style.textContent = `@media (orientation:portrait) and (pointer:coarse){html,body{width:100dvh;height:100dvw}body{position:fixed;top:0;left:100dvw;transform:rotate(90deg);transform-origin:top left;overflow:hidden;min-height:0}.start,.book,.talk,.cards{height:100%!important;min-height:0!important}.start__stage{width:max(100dvh,calc(100dvw * var(--ar)))}}`;
+  document.head.appendChild(style);
+  if (installed || !root.requestFullscreen) return;
+  async function enter(){try{if(!document.fullscreenElement)await root.requestFullscreen({navigationUI:"hide"});try{await screen.orientation?.lock?.("landscape")}catch{}}catch{}}
+  document.addEventListener("click",async(e)=>{const l=e.target.closest?.("a[href]");if(!l){enter();return}const u=new URL(l.href,location.href);if(u.origin!==location.origin||document.fullscreenElement)return;e.preventDefault();await enter();location.href=u.href},{capture:true});
+  document.addEventListener("pointerdown",(e)=>{if(!e.target.closest?.("a[href]"))enter()},{capture:true,passive:true});
+})();
+</script>
   <script type="module" src="reader.js?v=21"></script>
 </body>
 </html>
