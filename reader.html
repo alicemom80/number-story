@@ -83,8 +83,9 @@
   const installed = matchMedia("(display-mode: fullscreen), (display-mode: standalone)").matches;
   const root = document.documentElement;
   if (!isPhone) return;
+  const setSize=()=>{const v=window.visualViewport;root.style.setProperty("--vw",(v?v.width:innerWidth)+"px");root.style.setProperty("--vh",(v?v.height:innerHeight)+"px")};setSize();addEventListener("resize",setSize);window.visualViewport?.addEventListener("resize",setSize);
   const style = document.createElement("style");
-  style.textContent = `@media (orientation:portrait) and (pointer:coarse){html,body{width:100dvh;height:100dvw}body{position:fixed;top:0;left:100dvw;transform:rotate(90deg);transform-origin:top left;overflow:hidden;min-height:0}.start,.book,.talk,.cards{height:100%!important;min-height:0!important}.start__stage{width:max(100dvh,calc(100dvw * var(--ar)))}.stage__img{width:100%;height:100%;object-fit:cover}.bubble{width:min(520px,44dvh);max-width:none;left:auto!important;right:4%!important;top:6%!important}.bubble--left{left:4%!important;right:auto!important}.lines{width:min(680px,72dvh);max-width:none}}`;
+  style.textContent = `@media (orientation:portrait) and (pointer:coarse){html,body{width:var(--vh);height:var(--vw)}body{position:fixed;top:0;left:var(--vw);transform:rotate(90deg);transform-origin:top left;overflow:hidden;min-height:0}.start,.book,.talk,.cards{height:100%!important;min-height:0!important}.stage__img{width:100%;height:100%;object-fit:cover}.bubble{width:min(520px,calc(var(--vh)*.44));max-width:none;left:auto!important;right:4%!important;top:6%!important}.bubble--left{left:4%!important;right:auto!important}.lines{width:min(680px,calc(var(--vh)*.72));max-width:none}}`;
   document.head.appendChild(style);
   if (installed || !root.requestFullscreen) return;
   async function enter(){try{if(!document.fullscreenElement)await root.requestFullscreen({navigationUI:"hide"});try{await screen.orientation?.lock?.("landscape")}catch{}}catch{}}
