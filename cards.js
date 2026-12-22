@@ -27,9 +27,9 @@ const NUMBER_ITEMS = [
   { key: "star", subject: "별이" },
 ];
 
-// 하나, 둘, 셋! 딸기가 세 개!
+// 개수를 하나씩 세지 않고 바로 말해요: 딸기가 세 개!
 const countLine = (n, subject) =>
-  `${COUNT_WORDS.slice(0, n).join(", ")}! ${subject} ${COUNTER_WORDS[n - 1]} 개!`;
+  `${subject} ${COUNTER_WORDS[n - 1]} 개!`;
 
 const numberCards = NUMBER_ITEMS.map((item, index) => {
   const n = index + 1;
