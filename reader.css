@@ -86,15 +86,16 @@ body {
   box-shadow: 0 4px 10px rgba(0, 0, 0, .25);
 }
 
-/* 말풍선: 말할 때마다 하나씩 더해지고 쪽을 넘길 때까지 남는다. 책 데이터의 bubble 위치(캐릭터 가까이)에 놓고,
+/* 말풍선: 캐릭터 가까이에 띄우고 대사가 끝나면 사라진다. 책 데이터의 bubble 위치가 있으면 우선 사용하고,
    위치 값이 없으면 위쪽 구석(코끼리는 왼쪽, 나머지는 오른쪽)에 아래로 쌓는다 */
 .bubbles { position: absolute; inset: 0; pointer-events: none; }
 .bubble {
-  --tail: 38px; /* 꼬리가 말풍선 안에서 놓일 자리(JS가 정한다) */
+  --tail: 38px;
   position: absolute; top: 8%; max-width: 46%; margin: 0; padding: 8px 18px;
   font: 400 clamp(22px, 4.6vmin, 40px) var(--title-font); line-height: 1.3; white-space: pre-line; text-align: center; text-wrap: balance; word-break: keep-all;
-  color: var(--ink); background: #fffdf5; border: 3px solid var(--ink); border-radius: 34px;
-  box-shadow: 0 5px 0 rgba(59, 51, 85, .22), 0 8px 16px rgba(0, 0, 0, .22); pointer-events: none;
+  color: var(--ink); background: #fffdf5; border: 3px solid var(--ink); border-radius: 24px 26px 22px 26px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .2); pointer-events: none;
+}
 }
 .bubble::after { content: ""; position: absolute; width: 22px; height: 22px; background: #fffdf5; border-radius: 0 0 8px 0; transform: rotate(45deg); }
 .bubble--left { left: 5%; }
@@ -114,20 +115,26 @@ body {
   border-top: 3px solid var(--ink); border-right: 3px solid var(--ink);
 }
 
-/* 해설 글: 말풍선과 같은 모양의 크림색 카드를 그림 아래쪽 가운데에 띄운다 */
+/* 해설 자막: 배경 없이 글자만 그림 아래쪽에 띄운다 */
 .lines {
   position: absolute; left: 50%; translate: -50% 0; width: max-content; max-width: calc(100% - 24px);
   bottom: calc(var(--bar-h) + 10px + env(safe-area-inset-bottom));
-  max-height: 40%; overflow-y: auto; padding: 8px 26px;
+  max-height: 34%; overflow-y: auto; padding: 0 8px;
   display: flex; flex-direction: column; gap: 2px; align-items: center;
-  background: #fffdf5; border: 3px solid var(--ink); border-radius: 34px;
-  box-shadow: 0 5px 0 rgba(59, 51, 85, .22), 0 8px 16px rgba(0, 0, 0, .22);
+  background: transparent; border: 0; border-radius: 0; box-shadow: none;
 }
 .line {
-  margin: 0; padding: 2px 6px; border-radius: 12px; text-align: center;
-  font: 400 clamp(22px, 4.6vmin, 40px) var(--title-font); line-height: 1.35; white-space: pre-line; text-wrap: balance; word-break: keep-all; cursor: pointer;
+  margin: 0; padding: 0; border-radius: 0; text-align: center;
+  font: 400 clamp(22px, 4.6vmin, 40px) var(--title-font); line-height: 1.35; white-space: pre-line; text-wrap: balance; word-break: keep-all; cursor: pointer; text-shadow: 0 2px 5px rgba(0, 0, 0, .85), 0 0 2px rgba(0, 0, 0, .9);
 }
-.line--now { background: #fff3c4; }
+.line--now { background: transparent; }
+
+.stage__big--sky {
+  top: 4%; left: 50%; right: auto; translate: -50% 0; min-width: 0; padding: 0;
+  color: #fff; background: transparent; border-radius: 0; box-shadow: none;
+  font-size: clamp(38px, 9vmin, 78px); -webkit-text-stroke: 4px #6753b5; paint-order: stroke fill;
+  text-shadow: 0 3px 8px rgba(0, 0, 0, .35); white-space: nowrap;
+}
 
 /* 아래 막대 */
 .bar {
@@ -213,10 +220,12 @@ body {
   .start .btn--big { min-height: 52px; padding: 0 16px; font-size: 18px; }
   .start .btn--big .ico { width: 30px; height: 30px; }
   .bubble { top: 6%; max-width: 30%; padding: 6px 12px; }
-  .lines { padding: 4px 20px; }
-  .bar .ico { width: 38px; height: 38px; }
-  .end--finish .btn--big { min-height: 52px; padding: 0 16px; font-size: 18px; }
-  .end--finish .btn--big .ico { width: 30px; height: 30px; }
+  .lines {
+  position: absolute; left: 50%; translate: -50% 0; width: max-content; max-width: calc(100% - 24px);
+  bottom: calc(var(--bar-h) + 10px + env(safe-area-inset-bottom));
+  max-height: 34%; overflow-y: auto; padding: 0 8px;
+  display: flex; flex-direction: column; gap: 2px; align-items: center;
+  background: transparent; border: 0; border-radius: 0; box-shadow: none;
 }
 @media (prefers-reduced-motion: no-preference) {
   .stage__img { animation: pagein .25s ease-out; }

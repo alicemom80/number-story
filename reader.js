@@ -131,6 +131,14 @@ function clearBubbles(fromIndex = 0) {
   });
 }
 
+function removeBubble(index) {
+  bubbles = bubbles.filter((bubble) => {
+    if (bubble.index !== index) return true;
+    bubble.el.remove();
+    return false;
+  });
+}
+
 const touches = (a, b) => a.left < b.left + b.width && a.left + a.width > b.left
   && a.top < b.top + b.height && a.top + a.height > b.top;
 
@@ -218,7 +226,12 @@ function breakAtSentences(el) {
 }
 
 function showBubble(clip, index) {
-  const at = clip.bubble ?? null;
+  const tallSpeakers = new Set(["big", "giraffe", "brachio", "ptera", "trex"]);
+  const at = clip.bubble ?? {
+    x: clip.speaker === "elephant" ? 24 : 76,
+    y: tallSpeakers.has(clip.speaker) ? 46 : 66,
+    tail: "down",
+  };
   // 같은 캐릭터(거의 같은 자리)가 다시 말하면, 그 캐릭터의 앞 말풍선은 새 말로 바꾼다
   bubbles = bubbles.filter((bubble) => {
     const same = at && bubble.at
@@ -245,7 +258,7 @@ function showBubble(clip, index) {
 function showClip(clips, index) {
   const clip = clips[index];
   if (clip.speaker === NARRATOR) {
-    markNow(index);
+    showCaption(clip.text, index);
   } else {
     markNow(-1);
     showBubble(clip, index);
@@ -334,6 +347,7 @@ async function playOneByOne(clips, start, mine) {
       toast("'다시 듣기'를 눌러 주세요.");
       return false;
     }
+    if (clips[i].speaker !== NARRATOR) removeBubble(i);
     await sleep(gapAfter(clips, i));
     if (mine !== runId) return false;
   }
@@ -351,6 +365,7 @@ async function playAll(clips, start, mine) {
       toast("'다시 듣기'를 눌러 주세요.");
       return false;
     }
+    if (clips[i].speaker !== NARRATOR) removeBubble(i);
     await sleep(gapAfter(clips, i));
     if (mine !== runId) return false;
   }
