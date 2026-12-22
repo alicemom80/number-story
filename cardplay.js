@@ -103,7 +103,7 @@
     return e;
   };
 
-  // row 화면: 그림을 개수만큼 늘어놓고 사이에 기호(＋ － ＝ ＞ ＜)를 넣는다. 크기는 fitRow 가 맞춘다
+  // row 화면: 그림을 개수만큼 늘어놓고 사이에 기호(＋ － ＝)를 넣는다. 크기는 fitRow 가 맞춘다
   function rowEl(parts) {
     const row = el('div', 'cp-row');
     parts.forEach((p) => {

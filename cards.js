@@ -1,6 +1,6 @@
 // 숫자 카드놀이: 카드 묶음이 둘(숫자 카드, 기호 카드)이고, 열리면 합쳐서 바로 시작해요. 순서는 섞여요.
 //   숫자 카드(1~10): 그림(수량) → 숫자 큰 글자 → 한글 숫자
-//   기호 카드(＋ － ＝ ＞ ＜): 그림(식) → 기호 큰 글자 → 기호 이름
+//   기호 카드(＋ － ＝): 그림(식) → 기호 큰 글자 → 기호 이름
 // 공용 모듈 cardplay.js(공용/카드놀이의 복사본)를 써요. 읽는 말은 모두 한글이에요(개수는 하나·둘·셋).
 // 지금 소리는 브라우저 기본 음성이에요. 녹음 파일(mp3)이 생기면 speak() 만 바꾸면 돼요.
 import { isInApp, openOutside } from "./js/outside.js";
@@ -54,10 +54,7 @@ const SYMBOLS = [
     say: "사과 세 개 빼기 사과 한 개는 사과 두 개!" },
   { id: "equal", glyph: "=", name: "같아요", parts: [apples(2), { text: "=" }, apples(2)],
     say: "사과 두 개와 사과 두 개는 같아요!" },
-  { id: "greater", glyph: ">", name: "커요", parts: [apples(3), { text: ">" }, apples(1)],
-    say: "사과 세 개는 사과 한 개보다 커요!" },
-  { id: "less", glyph: "<", name: "작아요", parts: [apples(1), { text: "<" }, apples(3)],
-    say: "사과 한 개는 사과 세 개보다 작아요!" },
+
 ];
 
 const symbolCards = SYMBOLS.map((s) => ({

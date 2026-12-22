@@ -51,3 +51,8 @@ button, a { font-family: inherit; }
   .book img { border-radius: 10px; }
   .copyright { padding: 2px 6px 6px; }
 }
+
+/* 설정 버튼과 책 넘김 컨트롤은 입력이 없으면 잠시 뒤 감춘다. */
+.pbtn, .bar, .talk__next { transition: opacity 180ms ease; }
+body.controls-idle .pbtn, body.controls-idle .bar, body.controls-idle .talk__next { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .pbtn, .bar, .talk__next { transition: none; } }
