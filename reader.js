@@ -147,17 +147,17 @@ function nudgeApart(box, others, bounds, anchor, tail) {
   const { width, height } = box;
   let { left, top } = box;
   const fits = (l, t) => l >= bounds.left && t >= bounds.top && l + width <= bounds.right && t + height <= bounds.bottom;
-  const reaches = (l, t) => (tail === "down"
+  const reaches = (l, t) => (tail === "down" || tail === "up"
     ? anchor.x >= l + 24 && anchor.x <= l + width - 24
     : anchor.y >= t + 20 && anchor.y <= t + height - 20);
   others.forEach((other) => {
     if (!touches({ left, top, width, height }, other)) return;
     // 머리 위(down)는 옆이나 위로, 옆(left·right)은 위아래로만 비킨다. 캐릭터를 가리거나 꼬리가 캐릭터를 놓치는 자리는 쓰지 않는다.
-    const sideways = tail === "down"
+    const sideways = tail === "down" || tail === "up"
       ? [other.left - BUBBLE_GAP - width, other.left + other.width + BUBBLE_GAP].map((l) => [l, top])
       : [];
     const upDown = [other.top - BUBBLE_GAP - height, other.top + other.height + BUBBLE_GAP]
-      .filter((t) => tail !== "down" || t < top)
+      .filter((t) => tail === "down" ? t < top : tail === "up" ? t > top : true)
       .map((t) => [left, t]);
     const distance = ([l, t]) => Math.abs(l - left) + Math.abs(t - top);
     const [best] = [...sideways, ...upDown]
@@ -184,6 +184,7 @@ function placeBubble(entry, others) {
   const { width, height } = el.getBoundingClientRect();
   let left = anchor.x - width / 2;
   let top = anchor.y - height - TAIL_GAP;
+  if (tail === "up") top = anchor.y + TAIL_GAP;
   if (tail === "left") { left = anchor.x + TAIL_GAP; top = anchor.y - height / 2; }
   if (tail === "right") { left = anchor.x - width - TAIL_GAP; top = anchor.y - height / 2; }
   const bounds = {
@@ -193,7 +194,7 @@ function placeBubble(entry, others) {
   left = clamp(left, bounds.left, bounds.right - width);
   top = clamp(top, bounds.top, bounds.bottom - height);
   ({ left, top } = nudgeApart({ left, top, width, height }, others, bounds, anchor, tail));
-  const tailPos = tail === "down" ? clamp(anchor.x - left, 24, width - 24) : clamp(anchor.y - top, 20, height - 20);
+  const tailPos = tail === "down" || tail === "up" ? clamp(anchor.x - left, 24, width - 24) : clamp(anchor.y - top, 20, height - 20);
 
   el.style.left = `${left}px`;
   el.style.top = `${top}px`;
@@ -284,6 +285,7 @@ function splitSentences(text) {
 const silentMs = (text) => clamp(text.length * SILENT_MS_PER_CHAR, SILENT_MIN_MS, SILENT_MAX_MS);
 
 function showCaption(text, index) {
+  text = text.trim().replace(/^[“"‘]/u, "").replace(/[”"’]$/u, "");
   els.lines.replaceChildren(createLine({ speaker: NARRATOR, text }, index));
   els.lines.hidden = false;
   breakAtSentences(els.lines.firstElementChild);
@@ -410,11 +412,8 @@ function drawPage() {
     els.lines.replaceChildren(); // 한 줄씩 보기: 읽을 때 한 문장씩 채운다
     els.lines.hidden = true;
   } else {
-    const narrations = current.clips
-      .map((clip, index) => ({ clip, index }))
-      .filter(({ clip }) => clip.speaker === NARRATOR);
-    els.lines.replaceChildren(...narrations.map(({ clip, index }) => createLine(clip, index)));
-    els.lines.hidden = narrations.length === 0;
+    els.lines.replaceChildren();
+    els.lines.hidden = true;
   }
   clearBubbles();
   els.count.textContent = `${page + 1} / ${book.pages.length}`;
