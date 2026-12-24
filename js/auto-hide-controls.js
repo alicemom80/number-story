@@ -25,6 +25,6 @@
   document.addEventListener("keydown", () => { reveal(); hideSoon(); }, { capture: true });
   document.addEventListener("focusin", () => { reveal(); hideSoon(); }, { capture: true });
 
-  reveal();
-  hideSoon();
+  // Start hidden; a touch reveals the controls temporarily.
+  document.body.classList.add("controls-idle");
 })();

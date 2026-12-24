@@ -236,5 +236,5 @@ body {
 
 /* 설정 버튼과 책 넘김 컨트롤은 입력이 없으면 잠시 뒤 감춘다. */
 .pbtn, .bar, .talk__next { transition: opacity 180ms ease; }
-body.controls-idle .pbtn, body.controls-idle .bar, body.controls-idle .talk__next { opacity: 0; }
+body.controls-idle .pbtn, body.controls-idle .bar, body.controls-idle .talk__next { opacity: 0; pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { .pbtn, .bar, .talk__next { transition: none; } }
