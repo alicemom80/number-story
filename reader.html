@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jua&family=Gowun+Dodum&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="reader.css?v=21">
+  <link rel="stylesheet" href="reader.css?v=22">
 </head>
 <body>
   <!-- 1. 시작 화면: 그림이 꽉 차고, 위에 제목과 읽기 버튼 (소리를 켜려면 누르는 동작이 한 번 필요해요) -->
@@ -94,7 +94,7 @@
   const bs=document.createElement('style');bs.textContent='.bubble{transition:opacity .4s}.bubble--old{opacity:0!important}';document.head.appendChild(bs);const watch=()=>{const box=document.getElementById('bubbles');if(!box)return;new MutationObserver(()=>{[...box.querySelectorAll('.bubble')].slice(0,-1).forEach(b=>{b.classList.add('bubble--old');setTimeout(()=>b.remove(),450)})}).observe(box,{childList:true})};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',watch);else watch();
 })();
 </script>
-  <script type="module" src="reader.js?v=21"></script>
-  <script src="js/auto-hide-controls.js?v=1"></script>
+  <script type="module" src="reader.js?v=22"></script>
+  <script src="js/auto-hide-controls.js?v=2"></script>
 </body>
 </html>

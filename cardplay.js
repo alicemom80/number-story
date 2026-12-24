@@ -19,11 +19,11 @@
   if (typeof module === 'object' && module.exports) module.exports = api;
   else root.CardPlay = api;
 })(typeof window !== 'undefined' ? window : globalThis, function () {
-  const TAP_MAX_PX = 10;         // 이보다 덜 움직이면 '누르기'
-  const SWIPE_MIN_PX = 50;       // 이만큼 이상 밀어야 넘어간다
-  const SWIPE_FRACTION = 0.2;    // 또는 화면 폭의 이 비율
-  const FLICK_MIN_PX = 24;       // 짧게 휙 쓸어도 넘어간다: 이 거리 이상이고
-  const FLICK_PX_PER_MS = 0.45;  // 이 속도 이상일 때
+  const TAP_MAX_PX = 7;         // 이보다 덜 움직이면 '누르기'
+  const SWIPE_MIN_PX = 30;       // 이만큼 이상 밀어야 넘어간다
+  const SWIPE_FRACTION = 0.12;    // 또는 화면 폭의 이 비율
+  const FLICK_MIN_PX = 14;       // 짧게 휙 쓸어도 넘어간다: 이 거리 이상이고
+  const FLICK_PX_PER_MS = 0.28;  // 이 속도 이상일 때
   const RUBBER = 0.3;            // 맨 앞·맨 끝에서 더 밀 때 화면이 따라오는 비율
   const GAP_PX = 16;             // 넘어가는 두 장 사이 틈
   const MAX_TEXT_VW = 0.3;       // 큰 글자 크기: 화면 폭의 30%

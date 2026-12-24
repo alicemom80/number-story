@@ -4,7 +4,7 @@
   "series": "숫자편",
   "level": 2,
   "ages": "2~5세",
-  "cover": "n2.webp",
+  "cover": "n2.webp?v=4",
   "captions": "one",
   "talk": [
     {
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "image": "3.webp?v=3",
+      "image": "3.webp?v=4",
       "big": "4",
       "clips": [
         {
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "image": "4.webp?v=3",
+      "image": "4.webp?v=4",
       "big": "5 6",
       "clips": [
         {
@@ -126,7 +126,7 @@
       ]
     },
     {
-      "image": "5.webp",
+      "image": "5.webp?v=4",
       "big": "7 8",
       "clips": [
         {
@@ -162,7 +162,7 @@
       ]
     },
     {
-      "image": "6.webp",
+      "image": "6.webp?v=4",
       "big": "9",
       "clips": [
         {
@@ -198,7 +198,7 @@
       ]
     },
     {
-      "image": "7.webp",
+      "image": "7.webp?v=4",
       "big": "10",
       "clips": [
         {

@@ -1,5 +1,5 @@
 (() => {
-  const HIDE_MS = 1000;
+  const HIDE_MS = 2000;
   let timer = 0;
   const activePointers = new Set();
   const reveal = () => {

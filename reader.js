@@ -462,6 +462,14 @@ function onStart() {
 }
 
 function setupControls() {
+  // 모바일 기기 뒤로가기는 이전에 열었던 동화 쪽 대신 책 시작 화면으로 돌아간다.
+  const startUrl = location.href;
+  history.pushState({ storyBackGuard: true }, "", startUrl);
+  window.addEventListener("popstate", () => {
+    stopVoice();
+    show("start");
+    history.pushState({ storyBackGuard: true }, "", startUrl);
+  });
   els.startBtn.addEventListener("click", onStart);
   els.prev.addEventListener("click", () => goTo(page - 1));
   els.next.addEventListener("click", () => goTo(page + 1));
