@@ -20,10 +20,10 @@
   else root.CardPlay = api;
 })(typeof window !== 'undefined' ? window : globalThis, function () {
   const TAP_MAX_PX = 7;         // 이보다 덜 움직이면 '누르기'
-  const SWIPE_MIN_PX = 30;       // 이만큼 이상 밀어야 넘어간다
-  const SWIPE_FRACTION = 0.12;    // 또는 화면 폭의 이 비율
-  const FLICK_MIN_PX = 14;       // 짧게 휙 쓸어도 넘어간다: 이 거리 이상이고
-  const FLICK_PX_PER_MS = 0.28;  // 이 속도 이상일 때
+  const SWIPE_MIN_PX = 24;       // 이만큼 이상 밀어야 넘어간다
+  const SWIPE_FRACTION = 0.04;    // 또는 화면 폭의 이 비율
+  const FLICK_MIN_PX = 10;       // 짧게 휙 쓸어도 넘어간다: 이 거리 이상이고
+  const FLICK_PX_PER_MS = 0.16;  // 이 속도 이상일 때
   const RUBBER = 0.3;            // 맨 앞·맨 끝에서 더 밀 때 화면이 따라오는 비율
   const GAP_PX = 16;             // 넘어가는 두 장 사이 틈
   const MAX_TEXT_VW = 0.3;       // 큰 글자 크기: 화면 폭의 30%
@@ -280,13 +280,13 @@
       state.drag.peek = mount(state.pos + dir, dir * shift());
     };
     stage.addEventListener('pointerdown', (e) => {
-      if (state.busy || state.drag || e.target.closest('button')) return;
-      state.drag = { x0: e.clientX, t0: performance.now(), dx: 0, moved: false, peek: null, dir: 0 };
+      if (state.busy || state.drag || e.isPrimary === false || (e.pointerType === 'mouse' && e.button !== 0) || e.target.closest('button')) return;
+      state.drag = { pointerId: e.pointerId, x0: e.clientX, t0: performance.now(), dx: 0, moved: false, peek: null, dir: 0 };
       try { stage.setPointerCapture(e.pointerId); } catch (err) { /* 못 잡아도 놀이는 계속 */ }
     });
     stage.addEventListener('pointermove', (e) => {
       const d = state.drag;
-      if (!d) return;
+      if (!d || d.pointerId !== e.pointerId) return;
       d.dx = e.clientX - d.x0;
       if (!d.moved && Math.abs(d.dx) < TAP_MAX_PX) return;
       d.moved = true;
@@ -298,7 +298,15 @@
     });
     const release = (e, cancelled) => {
       const d = state.drag;
-      if (!d) return;
+      if (!d || d.pointerId !== e.pointerId) return;
+      if (!cancelled) {
+        d.dx = e.clientX - d.x0;
+        if (Math.abs(d.dx) >= TAP_MAX_PX) {
+          d.moved = true;
+          const dir = d.dx < 0 ? 1 : -1;
+          if (d.dir !== dir) setPeek(dir);
+        }
+      }
       state.drag = null;
       try { stage.releasePointerCapture(e.pointerId); } catch (err) { /* 이미 풀림 */ }
       if (!d.moved) { if (!cancelled) say(state.pos); return; }   // 살짝 눌렀다 뗐다: 소리 다시
