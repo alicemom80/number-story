@@ -227,6 +227,7 @@ body {
   display: flex; flex-direction: column; gap: 2px; align-items: center;
   background: transparent; border: 0; border-radius: 0; box-shadow: none;
 }
+}
 @media (prefers-reduced-motion: no-preference) {
   .stage__img { animation: pagein .25s ease-out; }
   .bubble { animation: bubblein .28s ease-out; }
